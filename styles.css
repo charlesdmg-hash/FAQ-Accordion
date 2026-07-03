@@ -17,7 +17,7 @@ body {
 .grid-container {
     display: grid;
     grid-template-columns: 1fr;
-    justify-content: center;
+    place-items: center;
 }
 
 .card {
@@ -34,6 +34,7 @@ body {
 }
 
 .card img {
+    margin-left: 20px;
     display: inline;
     width: 30px;
 }
@@ -48,12 +49,16 @@ body {
 }
 
 .question {
-    font-size: 26px;
+    font-size: 22px;
     display: inline-block;
     color: hsl(292, 42%, 14%);
-    font-weight: 700;
+    font-weight: 600;
     text-align: left;
     width: 75%;
+}
+
+.question:hover {
+    color: hsl(292, 16%, 49%);
 }
 
 .plus {
@@ -65,10 +70,14 @@ body {
     margin-left: 15px;
 }
 
+.plus:hover {
+    cursor: pointer;
+}
+
 
 .faq-item {
-    display: inline;
-    padding: 20px 0;
+    display: inline-block;
+    padding: 0;
 }
 
 .answer {
@@ -76,3 +85,4 @@ body {
     overflow: hidden;
     font-size: 16px;
 }
+
