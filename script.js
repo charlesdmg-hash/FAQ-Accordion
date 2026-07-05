@@ -11,10 +11,10 @@ buttons.forEach((button, index) => {
 
         if (answer.style.maxHeight) {
             answer.style.maxHeight = null;
-            icon.src = "/assets/images/icon-plus.svg";
+            icon.src = "./assets/images/icon-plus.svg";
         } else {
             answer.style.maxHeight = answer.scrollHeight + "px";
-            icon.src = "/assets/images/icon-minus.svg";
+            icon.src = "./assets/images/icon-minus.svg";
         }
     });
 });
