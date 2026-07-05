@@ -1,7 +1,5 @@
 const answers = document.querySelectorAll(".answer");
 const buttons = document.querySelectorAll(".plus");
-const minus = document.querySelector("button img");
-
 
 
 buttons.forEach((button, index) => {
