@@ -1,11 +1,20 @@
-const answer = document.querySelector(".answer");
-const button = document.querySelector(".plus");
+const answers = document.querySelectorAll(".answer");
+const buttons = document.querySelectorAll(".plus");
 const minus = document.querySelector("button img");
 
 
 
-button.addEventListener ("click", function() {
-    answer.style.maxHeight = answer.scrollHeight + "px";
-    answer.style.overflow = "visible";
-    minus.src = "/assets/images/icon-minus.svg"
+buttons.forEach((button, index) => {
+    button.addEventListener("click", function () {
+        const answer = answers[index];
+        const icon = button.querySelector("img");
+
+        if (answer.style.maxHeight) {
+            answer.style.maxHeight = null;
+            icon.src = "/assets/images/icon-plus.svg";
+        } else {
+            answer.style.maxHeight = answer.scrollHeight + "px";
+            icon.src = "/assets/images/icon-minus.svg";
+        }
+    });
 });

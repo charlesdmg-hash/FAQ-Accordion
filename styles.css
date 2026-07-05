@@ -82,7 +82,14 @@ body {
 
 .answer {
     max-height: 0px;
+    text-align: left;
+    margin: 0 30px;
     overflow: hidden;
     font-size: 16px;
 }
 
+@media (min-width: 1440px) {
+    .bg-div {
+        background-image: url(./assets/images/background-pattern-desktop.svg);
+    }
+}
